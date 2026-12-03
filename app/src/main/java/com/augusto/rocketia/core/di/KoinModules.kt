@@ -45,10 +45,27 @@ val dataModule = module {
     }
     single<AIChatHistoryDao> { get<RocketAIDatabase>().aiChatHistoryDao() }
 
-    single<AIChatLocalDataSource> { AIChatLocalDataSourceImpl(get(named("IO")), get(), get()) }
-    single<AIChatRemoteDataSource> { AIChatRemoteDataSourceImpl(get(named("IO")), get()) }
+    single<AIChatLocalDataSource> {
+        AIChatLocalDataSourceImpl(
+            get(named("IO")),
+            get<AIChatHistoryDao>(),
+            get<UserSettingsPreferences>()
+        )
+    }
 
-    single<AIChatRepository> { AIChatRepositoryImpl(get(), get()) }
+    single<AIChatRemoteDataSource> {
+        AIChatRemoteDataSourceImpl(
+            get(named("IO")),
+            get<AIAPIService>()
+        )
+    }
+
+    single<AIChatRepository> {
+        AIChatRepositoryImpl(
+            get<AIChatLocalDataSource>(),
+            get<AIChatRemoteDataSource>()
+        )
+    }
 }
 
 val domainModule = module {

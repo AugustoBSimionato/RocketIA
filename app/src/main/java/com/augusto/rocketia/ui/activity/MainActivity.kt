@@ -1,4 +1,4 @@
-package com.augusto.rocketia.ui
+package com.augusto.rocketia.ui.activity
 
 import android.os.Bundle
 import androidx.appcompat.app.AppCompatActivity
