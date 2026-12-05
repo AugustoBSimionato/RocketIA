@@ -5,7 +5,8 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:padding="@dimen/md_16dp"
-    tools:context=".ui.AIChatFragment">
+    android:id="@+id/clAIChatContainer"
+    tools:context=".ui.fragment.AIChatFragment">
 
     <LinearLayout
         android:id="@+id/llAppName"
@@ -32,6 +33,7 @@
             android:textStyle="bold" />
 
         <ImageButton
+            android:id="@+id/ibUserSettings"
             android:layout_width="@dimen/lg_48dp"
             android:layout_height="@dimen/xlg_54dp"
             android:backgroundTint="@color/background_elevated"
@@ -51,6 +53,18 @@
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         android:textColor="@color/text_body" />
+
+    <ProgressBar
+        android:id="@+id/pbAIChatLoading"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:indeterminateTint="@color/brand"
+        android:visibility="gone"
+        tools:visibility="visible"
+        app:layout_constraintBottom_toBottomOf="@+id/rvStudyAIChat"
+        app:layout_constraintEnd_toEndOf="@+id/rvStudyAIChat"
+        app:layout_constraintStart_toStartOf="@+id/rvStudyAIChat"
+        app:layout_constraintTop_toTopOf="@+id/rvStudyAIChat" />
 
     <androidx.recyclerview.widget.RecyclerView
         android:id="@+id/rvStudyAIChat"
@@ -77,8 +91,8 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:gravity="top|start"
+            android:inputType="textCapSentences"
             android:hint="@string/qual_a_sua_duvida_sobre"
-            android:lines="3"
             android:textColor="@color/white" />
 
     </com.google.android.material.textfield.TextInputLayout>

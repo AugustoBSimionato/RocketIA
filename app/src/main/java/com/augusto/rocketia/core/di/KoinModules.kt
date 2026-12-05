@@ -19,6 +19,9 @@ import com.augusto.rocketia.domain.usecase.CheckHasSelectedStackUseCase
 import com.augusto.rocketia.domain.usecase.GetAIChatBySelectedStackUseCase
 import com.augusto.rocketia.domain.usecase.GetSelectedStackUseCase
 import com.augusto.rocketia.domain.usecase.SendUserQuestionUseCase
+import com.augusto.rocketia.ui.viewmodel.AIChatHistoryViewModel
+import com.augusto.rocketia.ui.viewmodel.AIChatViewModel
+import com.augusto.rocketia.ui.viewmodel.ChooseStackViewModel
 import com.augusto.rocketia.ui.viewmodel.WelcomeViewModel
 import kotlinx.coroutines.CoroutineDispatcher
 import kotlinx.coroutines.Dispatchers
@@ -78,4 +81,7 @@ val domainModule = module {
 
 val uiModule = module {
     viewModelOf(::WelcomeViewModel)
+    viewModelOf(::ChooseStackViewModel)
+    viewModelOf(::AIChatViewModel)
+    viewModelOf(::AIChatHistoryViewModel)
 }

@@ -52,6 +52,8 @@ dependencies {
     implementation(libs.koin.android)
     implementation(libs.dagger.hilt.android)
     ksp(libs.dagger.hilt.compiler)
+    implementation(libs.androidx.recyclerview)
+    implementation(libs.markwon)
 
     implementation(libs.androidx.core.ktx)
     implementation(platform(libs.firebase.bom))

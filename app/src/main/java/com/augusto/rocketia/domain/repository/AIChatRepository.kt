@@ -9,4 +9,5 @@ interface AIChatRepository {
 
     suspend fun sendUserQuestion(question: String)
     suspend fun changeStack(stack: String)
+    suspend fun getAIChatByStack(stack: String) : List<AIChatText>
 }
