@@ -19,6 +19,7 @@ recyclerview = "1.4.0"
 markwon = "4.6.2"
 compose-bom = "2026.11.01"
 compose-compiler = "2.5.0"
+ui = "1.13.1"
 
 [libraries]
 androidx-core-ktx = { group = "androidx.core", name = "core-ktx", version.ref = "coreKtx" }
@@ -41,11 +42,12 @@ dagger-hilt-compiler = { module = "com.google.dagger:hilt-compiler", version.ref
 androidx-recyclerview = { module = "androidx.recyclerview:recyclerview", version.ref = "recyclerview" }
 markwon = { module = "io.noties.markwon:core", version.ref = "markwon" }
 compose-bom = { module = "androidx.compose:compose-bom", version.ref = "compose-bom" }
-compose-ui = { module = "androidx.compose.ui:ui", version.ref = "compose-bom" }
+compose-ui = { module = "androidx.compose.ui:ui" }
 compose-material3 = { module = "androidx.compose.material3:material3" }
 compose-ui-tooling = { module = "androidx.compose.ui:ui-tooling"  }
 compose-ui-tooling-preview = { module = "androidx.compose.ui:ui-tooling-preview" }
 compose-ui-viewbinding = { module = "androidx.compose.ui:ui-viewbinding" }
+androidx-ui = { group = "androidx.compose.ui", name = "ui", version.ref = "ui" }
 
 [bundles]
 navigation = ["navigation-ui-ktx", "navigation-fragment-ktx"]
