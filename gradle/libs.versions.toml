@@ -18,8 +18,10 @@ dagger-hilt = "2.55"
 recyclerview = "1.4.0"
 markwon = "4.6.2"
 compose-bom = "2026.11.01"
-compose-compiler = "2.5.0"
 ui = "1.13.1"
+mockk = "1.14.5"
+roboeletric = "4.15.1"
+kotlinxCoroutinesTest = "1.10.2"
 
 [libraries]
 androidx-core-ktx = { group = "androidx.core", name = "core-ktx", version.ref = "coreKtx" }
@@ -48,6 +50,10 @@ compose-ui-tooling = { module = "androidx.compose.ui:ui-tooling"  }
 compose-ui-tooling-preview = { module = "androidx.compose.ui:ui-tooling-preview" }
 compose-ui-viewbinding = { module = "androidx.compose.ui:ui-viewbinding" }
 androidx-ui = { group = "androidx.compose.ui", name = "ui", version.ref = "ui" }
+mockk = { module = "io.mockk:mockk", version.ref = "mockk" }
+mockk-android = { module = "io.mockk:mockk-android", version.ref = "mockk" }
+roboeletric = { module = "org.robolectric:robolectric", version.ref = "roboeletric" }
+kotlinx-coroutines-test = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-test", version.ref = "kotlinxCoroutinesTest" }
 
 [bundles]
 navigation = ["navigation-ui-ktx", "navigation-fragment-ktx"]
