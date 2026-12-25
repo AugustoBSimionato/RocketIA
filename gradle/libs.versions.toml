@@ -20,8 +20,9 @@ markwon = "4.6.2"
 compose-bom = "2026.11.01"
 ui = "1.13.1"
 mockk = "1.14.5"
-roboeletric = "4.15.1"
+roboletric = "4.15.1"
 kotlinxCoroutinesTest = "1.10.2"
+turbine = "1.2.1"
 
 [libraries]
 androidx-core-ktx = { group = "androidx.core", name = "core-ktx", version.ref = "coreKtx" }
@@ -52,8 +53,9 @@ compose-ui-viewbinding = { module = "androidx.compose.ui:ui-viewbinding" }
 androidx-ui = { group = "androidx.compose.ui", name = "ui", version.ref = "ui" }
 mockk = { module = "io.mockk:mockk", version.ref = "mockk" }
 mockk-android = { module = "io.mockk:mockk-android", version.ref = "mockk" }
-roboeletric = { module = "org.robolectric:robolectric", version.ref = "roboeletric" }
+roboletric = { module = "org.robolectric:robolectric", version.ref = "roboletric" }
 kotlinx-coroutines-test = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-test", version.ref = "kotlinxCoroutinesTest" }
+turbine = { module = "app.cash.turbine:turbine", version.ref = "turbine" }
 
 [bundles]
 navigation = ["navigation-ui-ktx", "navigation-fragment-ktx"]
