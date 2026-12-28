@@ -1,3 +1,4 @@
+import app.cash.paparazzi.gradle.PrepareResourcesTask
 import org.jetbrains.kotlin.gradle.dsl.JvmTarget
 
 plugins {
@@ -7,6 +8,7 @@ plugins {
     alias(libs.plugins.ksp)
     alias(libs.plugins.dagger.hilt.android)
     alias(libs.plugins.compose.compiler)
+    alias(libs.plugins.paparazzi)
 }
 
 android {
@@ -56,6 +58,12 @@ android {
 kotlin {
     compilerOptions {
         jvmTarget = JvmTarget.JVM_11
+    }
+}
+
+afterEvaluate {
+    tasks.withType<PrepareResourcesTask>().configureEach {
+        projectResourceDirs.add("src/test/res")
     }
 }
 
